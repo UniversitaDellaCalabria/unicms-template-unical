@@ -15,3 +15,7 @@
         fill: var(--dark_grey_unical);
     }
 }
+
+.it-header-slim-wrapper {
+    background: var(--bordeaux_unical);
+}
