@@ -81,10 +81,10 @@ name: uniCMS - Unical template
 platforms:
   - linux
   - web
-releaseDate: '2026-10-07'
+releaseDate: '2026-12-05'
 roadmap: 'https://github.com/UniversitaDellaCalabria/unicms-template-unical/issues'
 softwareType: standalone/web
-softwareVersion: 1.9.4
+softwareVersion: 1.9.5
 url: 'https://github.com/UniversitaDellaCalabria/unicms-template-unical'
 usedBy:
   - Università della Calabria - https://www.unical.it
