@@ -19,19 +19,13 @@
 <link rel="stylesheet" href="{% unicms_template_unical_static_path 'css/colors/unicms_star.css' %}" type="text/css">
 {% endblock custom_style %}
 
-{% block header_brand_wrapper %}
-<div class="d-none d-lg-inline col-lg-12">
-    {{ block.super }}
-</div>
-{% endblock header_brand_wrapper %}
-
 <!-- Logo in Header -->
 {% block header_center_logo_side %}
-<image src="{% unicms_template_unical_static_path 'images/logos/star.png' %}" class="h-100" />
+<image src="{% unicms_template_unical_static_path 'images/logos/star.svg' %}" class="h-100" />
 {% endblock header_center_logo_side %}
 
 {% block header_slim_mobile_org_name_side %}
-<image src="{% unicms_template_unical_static_path 'images/logos/star.png' %}" class="mw-100" />
+<image src="{% unicms_template_unical_static_path 'images/logos/star.svg' %}" class="mw-100" />
 {% endblock header_slim_mobile_org_name_side %}
 
 {% block header_center_right_zone %}
