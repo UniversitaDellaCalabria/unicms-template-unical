@@ -156,7 +156,7 @@ col-10 offset-2 col-lg-12 offset-lg-0
             </a>
             <div class="row d-none d-md-flex">
                 <div class="col-2 col-lg-3 text-end">
-                    <svg class="icon icon-md icon-light" aria-labelledby="search">
+                    <svg class="icon icon-md{% block search_engine_icon_class %} icon-light{% endblock search_engine_icon_class %}" aria-labelledby="search">
                         <title id="search">
                             {% trans 'Search' %}
                         </title>
