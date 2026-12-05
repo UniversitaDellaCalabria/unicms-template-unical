@@ -20,3 +20,7 @@ input.top-input {
     border: 1px solid var(--dark_grey_unical);
     color: var(--dark_grey_unical);
 }
+
+.it-header-slim-wrapper {
+    background: var(--bordeaux_unical);
+}
