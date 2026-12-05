@@ -15,3 +15,8 @@
         fill: var(--dark_grey_unical);
     }
 }
+
+input.top-input {
+    border: 1px solid var(--dark_grey_unical);
+    color: var(--dark_grey_unical);
+}
