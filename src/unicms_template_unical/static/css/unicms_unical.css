@@ -733,43 +733,36 @@ textarea {
   /*width: 100%;*/
 }
 
-
-/* Banner principale: larghezza piena, altezza automatica (esclusi gli slim) */
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim),
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) > a {
+/* Banner: altezza di riferimento = proporzioni delle slide di unical.it */
+.splide[id^="italia_carousel_"] {
+  --banner-height: calc(100vw * 631 / 1905);
+}
+@media (max-width: 767px) {
+  .splide[id^="italia_carousel_"]:has(picture source) {
+    --banner-height: calc(100vw * 800 / 800);
+  }
+}
+/* Tutte le slide alte quanto la più alta */
+.splide[id^="italia_carousel_"] .splide__slide:has(.it-hero-wrapper:not(.unical-hero-wrapper-slim)),
+.splide[id^="italia_carousel_"] .it-single-slide-wrapper:has(.it-hero-wrapper:not(.unical-hero-wrapper-slim)),
+.splide[id^="italia_carousel_"] .item:has(> .it-hero-wrapper:not(.unical-hero-wrapper-slim)) {
   display: grid;
   grid-template-columns: 100%;
-  align-items: stretch;
-  min-height: 0;
 }
-/* Immagine e testo nella stessa cella: vince il più alto */
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) .img-responsive-wrapper,
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) .img-responsive-wrapper ~ .container {
-  grid-area: 1 / 1;
+.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) {
+  min-height: var(--banner-height);
 }
+/* Immagine ancorata ai quattro bordi: riempie sempre, senza deformarsi */
 .splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) .img-responsive-wrapper {
-  position: relative;
-  display: grid;
-  height: auto;
-  aspect-ratio: auto !important;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) .img-responsive,
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) .img-wrapper,
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) picture {
-  position: static;
-  display: grid !important;
-  grid-template-columns: 100%;
-  height: auto !important;
-  padding: 0;
-}
-/* L'immagine copre sempre tutta l'area, senza deformarsi */
 .splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) picture img {
+  position: absolute;
+  inset: 0;
   width: 100% !important;
-  height: auto !important;
-  min-height: 100%;
+  height: 100% !important;
   object-fit: cover;
-}
-.splide[id^="italia_carousel_"] .it-hero-wrapper:not(.unical-hero-wrapper-slim) .img-responsive-wrapper ~ .container {
-  position: relative;
-  align-self: end;
 }
